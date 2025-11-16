@@ -1,0 +1,35 @@
+Algorithm Array
+    Input: array A, array B
+    sum ← 0
+
+    // Check elements of A not in B
+    for i from 0 to length(A)-1 do
+        exists ← false
+        for j from 0 to length(B)-1 do
+            if A[i] = B[j] then
+                exists ← true
+            end if
+        end for
+
+        if exists = false then
+            sum ← sum + A[i]
+        end if
+    end for
+
+    // Check elements of B not in A
+    for i from 0 to length(B)-1 do
+        exists ← false
+        for j from 0 to length(A)-1 do
+            if B[i] = A[j] then
+                exists ← true
+            end if
+        end for
+
+        if exists = false then
+            sum ← sum + B[i]
+        end if
+    end for
+
+    print "Distinct Sum = ", sum
+End Algorithm
+

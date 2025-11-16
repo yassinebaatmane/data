@@ -1,0 +1,17 @@
+Algorithm prob2
+    Input: k   // number of vector pairs
+
+    for t from 1 to k do
+        Input n
+        Read vectors v1[0..n-1]
+        Read vectors v2[0..n-1]
+
+        Call dot_product(v1, v2, n, ps)
+
+        if ps = 0 then
+            print "Vectors are orthogonal"
+        else
+            print "Vectors are not orthogonal"
+        end if
+    end for
+End 
